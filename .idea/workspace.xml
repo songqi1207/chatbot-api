@@ -79,7 +79,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1739948698180</updated>
-      <workItem from="1739948699328" duration="303000" />
+      <workItem from="1739948699328" duration="1130000" />
     </task>
     <task id="LOCAL-00001" summary="chatbot,feat:初始化">
       <option name="closed" value="true" />
@@ -89,7 +89,23 @@
       <option name="project" value="LOCAL" />
       <updated>1739948784884</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="chatbot,feat:初始化">
+      <option name="closed" value="true" />
+      <created>1739949012127</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1739949012127</updated>
+    </task>
+    <task id="LOCAL-00003" summary="chatbot,feat:初始化">
+      <option name="closed" value="true" />
+      <created>1739949122815</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1739949122815</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
