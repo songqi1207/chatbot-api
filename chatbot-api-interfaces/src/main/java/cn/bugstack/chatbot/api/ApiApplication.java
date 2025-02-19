@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
- * @author 小傅哥，微信：fustack
+ * @author songqi
  * @description 启动入口
- * @github https://github.com/fuzhengwei
- * @Copyright 公众号：bugstack虫洞栈 | 博客：https://bugstack.cn - 沉淀、分享、成长，让自己和他人都能有所收获！
+ * @gitcode https://gitcode.com/songqi1204
+ * 
  */
 @SpringBootApplication
 public class ApiApplication {
